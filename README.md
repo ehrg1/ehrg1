@@ -112,7 +112,7 @@ impaired users perceive their surroundings.
 
 <!-- QUOTE:START — updated daily by .github/workflows/quote.yml (do not edit between the markers) -->
 <p align="center">
-  <img src="https://readme-daily-quotes.vercel.app/api?type=horizontal&theme=tokyonight&quote=Don%27t%20let%20anyone%20define%20you.%20You%20define%20yourself.&author=Billie%20Jean%20King" alt="thought of the day" />
+  <img src="https://readme-daily-quotes.vercel.app/api?type=horizontal&theme=tokyonight&quote=Repetition%20does%20not%20transform%20a%20lie%20into%20a%20truth.&author=Franklin%20D.%20Roosevelt" alt="thought of the day" />
 </p>
 <!-- QUOTE:END -->
 
