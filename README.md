@@ -112,7 +112,7 @@ impaired users perceive their surroundings.
 
 <!-- QUOTE:START — updated daily by .github/workflows/quote.yml (do not edit between the markers) -->
 <p align="center">
-  <img src="https://readme-daily-quotes.vercel.app/api?type=horizontal&theme=tokyonight&quote=Where%20ever%20you%20are%2C%20you%20are%20one%20with%20the%20clouds%20and%20one%20with%20the%20sun%20and%20the%20stars%20you%20see.%20You%20are%20one%20with%20everything.&author=Shunryu%20Suzuki" alt="thought of the day" />
+  <img src="https://readme-daily-quotes.vercel.app/api?type=horizontal&theme=tokyonight&quote=To%20be%20fully%20alive%2C%20fully%20human%2C%20and%20completely%20awake%20is%20to%20be%20continually%20thrown%20out%20of%20the%20nest.&author=Pema%20Chodron" alt="thought of the day" />
 </p>
 <!-- QUOTE:END -->
 
