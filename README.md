@@ -112,7 +112,7 @@ impaired users perceive their surroundings.
 
 <!-- QUOTE:START — updated daily by .github/workflows/quote.yml (do not edit between the markers) -->
 <p align="center">
-  <img src="https://readme-daily-quotes.vercel.app/api?type=horizontal&theme=tokyonight&quote=All%20great%20truths%20begin%20as%20blasphemies.&author=George%20Bernard%20Shaw" alt="thought of the day" />
+  <img src="https://readme-daily-quotes.vercel.app/api?type=horizontal&theme=tokyonight&quote=Everybody%27s%20life%20is%20either%20rewarding%20or%20an%20example.&author=Tony%20Robbins" alt="thought of the day" />
 </p>
 <!-- QUOTE:END -->
 
