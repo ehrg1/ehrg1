@@ -112,7 +112,7 @@ impaired users perceive their surroundings.
 
 <!-- QUOTE:START — updated daily by .github/workflows/quote.yml (do not edit between the markers) -->
 <p align="center">
-  <img src="https://readme-daily-quotes.vercel.app/api?type=horizontal&theme=tokyonight&quote=Everybody%27s%20life%20is%20either%20rewarding%20or%20an%20example.&author=Tony%20Robbins" alt="thought of the day" />
+  <img src="https://readme-daily-quotes.vercel.app/api?type=horizontal&theme=tokyonight&quote=For%20fast-acting%20relief%20try%20slowing%20down.&author=Lily%20Tomlin" alt="thought of the day" />
 </p>
 <!-- QUOTE:END -->
 
