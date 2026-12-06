@@ -112,7 +112,7 @@ impaired users perceive their surroundings.
 
 <!-- QUOTE:START — updated daily by .github/workflows/quote.yml (do not edit between the markers) -->
 <p align="center">
-  <img src="https://readme-daily-quotes.vercel.app/api?type=horizontal&theme=tokyonight&quote=For%20fast-acting%20relief%20try%20slowing%20down.&author=Lily%20Tomlin" alt="thought of the day" />
+  <img src="https://readme-daily-quotes.vercel.app/api?type=horizontal&theme=tokyonight&quote=Everything%20has%20its%20beauty%2C%20but%20not%20everyone%20sees%20it.&author=Confucius" alt="thought of the day" />
 </p>
 <!-- QUOTE:END -->
 
