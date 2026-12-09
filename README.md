@@ -112,7 +112,7 @@ impaired users perceive their surroundings.
 
 <!-- QUOTE:START — updated daily by .github/workflows/quote.yml (do not edit between the markers) -->
 <p align="center">
-  <img src="https://readme-daily-quotes.vercel.app/api?type=horizontal&theme=tokyonight&quote=We%27re%20responsible%20for%20everything%20that%20happens%20to%20us.&author=Yanni" alt="thought of the day" />
+  <img src="https://readme-daily-quotes.vercel.app/api?type=horizontal&theme=tokyonight&quote=If%20you%20want%20something%20you%27ve%20never%20had%20you%20must%20be%20willing%20to%20do%20something%20you%27ve%20never%20done.&author=Thomas%20Jefferson" alt="thought of the day" />
 </p>
 <!-- QUOTE:END -->
 
