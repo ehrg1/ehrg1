@@ -112,7 +112,7 @@ impaired users perceive their surroundings.
 
 <!-- QUOTE:START — updated daily by .github/workflows/quote.yml (do not edit between the markers) -->
 <p align="center">
-  <img src="https://readme-daily-quotes.vercel.app/api?type=horizontal&theme=tokyonight&quote=If%20you%20want%20something%20you%27ve%20never%20had%20you%20must%20be%20willing%20to%20do%20something%20you%27ve%20never%20done.&author=Thomas%20Jefferson" alt="thought of the day" />
+  <img src="https://readme-daily-quotes.vercel.app/api?type=horizontal&theme=tokyonight&quote=Stay%20in%20college%2C%20get%20the%20knowledge.%20And%20stay%20there%20until%20you%27re%20through.%20If%20they%20can%20make%20penicillin%20out%20of%20moldy%20bread%2C%20they%20can%20sure%20make%20something%20out%20of%20you.%20Advice%20to%20a%20young%20person%20to%20continue%20his%20education.&author=Muhammad%20Ali" alt="thought of the day" />
 </p>
 <!-- QUOTE:END -->
 
