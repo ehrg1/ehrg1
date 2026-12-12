@@ -112,7 +112,7 @@ impaired users perceive their surroundings.
 
 <!-- QUOTE:START — updated daily by .github/workflows/quote.yml (do not edit between the markers) -->
 <p align="center">
-  <img src="https://readme-daily-quotes.vercel.app/api?type=horizontal&theme=tokyonight&quote=The%20big%20thing%20is%20to%20make%20a%20winning%20effort.%20I%27m%20not%20obsessed%20with%20wins.&author=Morgan%20Wootten" alt="thought of the day" />
+  <img src="https://readme-daily-quotes.vercel.app/api?type=horizontal&theme=tokyonight&quote=it%27s%20important%20to%20make%20sure%20that%20we%27re%20talking%20with%20each%20other%20in%20a%20way%20that%20heals%2C%20not%20in%20a%20way%20that%20wounds.&author=Barack%20Obama" alt="thought of the day" />
 </p>
 <!-- QUOTE:END -->
 
