@@ -112,7 +112,7 @@ impaired users perceive their surroundings.
 
 <!-- QUOTE:START — updated daily by .github/workflows/quote.yml (do not edit between the markers) -->
 <p align="center">
-  <img src="https://readme-daily-quotes.vercel.app/api?type=horizontal&theme=tokyonight&quote=You%20have%20the%20freedom%20to%20be%20yourself%2C%20your%20true%20self%2C%20here%20and%20now%2C%20and%20nothing%20can%20stand%20in%20your%20way.&author=Richard%20Bach" alt="thought of the day" />
+  <img src="https://readme-daily-quotes.vercel.app/api?type=horizontal&theme=tokyonight&quote=Make%20yourself%20so%20useful%20to%20other%20people%2C%20that%20they%20think%20you%20are%20irreplaceable.&author=Og%20Mandino" alt="thought of the day" />
 </p>
 <!-- QUOTE:END -->
 
