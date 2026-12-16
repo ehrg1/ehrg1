@@ -112,7 +112,7 @@ impaired users perceive their surroundings.
 
 <!-- QUOTE:START — updated daily by .github/workflows/quote.yml (do not edit between the markers) -->
 <p align="center">
-  <img src="https://readme-daily-quotes.vercel.app/api?type=horizontal&theme=tokyonight&quote=Remember%2C%20today%20is%20the%20tomorrow%20you%20worried%20about%20yesterday.&author=Dale%20Carnegie" alt="thought of the day" />
+  <img src="https://readme-daily-quotes.vercel.app/api?type=horizontal&theme=tokyonight&quote=If%20you%20do%20not%20conquer%20self%2C%20you%20will%20be%20conquered%20by%20self.&author=Napoleon%20Hill" alt="thought of the day" />
 </p>
 <!-- QUOTE:END -->
 
