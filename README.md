@@ -112,7 +112,7 @@ impaired users perceive their surroundings.
 
 <!-- QUOTE:START — updated daily by .github/workflows/quote.yml (do not edit between the markers) -->
 <p align="center">
-  <img src="https://readme-daily-quotes.vercel.app/api?type=horizontal&theme=tokyonight&quote=You%20can%20have%20results%20or%20excuses%2C%20but%20not%20both.&author=Arnold%20Schwarzenegger" alt="thought of the day" />
+  <img src="https://readme-daily-quotes.vercel.app/api?type=horizontal&theme=tokyonight&quote=Jihad%20is%20obligatory%20for%20the%20Muslims.&author=Abu%20Bakr%20%28R.A%29" alt="thought of the day" />
 </p>
 <!-- QUOTE:END -->
 
