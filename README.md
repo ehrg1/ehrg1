@@ -112,7 +112,7 @@ impaired users perceive their surroundings.
 
 <!-- QUOTE:START — updated daily by .github/workflows/quote.yml (do not edit between the markers) -->
 <p align="center">
-  <img src="https://readme-daily-quotes.vercel.app/api?type=horizontal&theme=tokyonight&quote=You%20have%20to%20keep%20breaking%20your%20heart%20until%20it%20opens.&author=Rumi" alt="thought of the day" />
+  <img src="https://readme-daily-quotes.vercel.app/api?type=horizontal&theme=tokyonight&quote=The%20greatest%20deception%20men%20suffer%20is%20from%20their%20own%20opinions.&author=Leonardo%20da%20Vinci" alt="thought of the day" />
 </p>
 <!-- QUOTE:END -->
 
