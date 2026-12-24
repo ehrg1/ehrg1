@@ -112,7 +112,7 @@ impaired users perceive their surroundings.
 
 <!-- QUOTE:START — updated daily by .github/workflows/quote.yml (do not edit between the markers) -->
 <p align="center">
-  <img src="https://readme-daily-quotes.vercel.app/api?type=horizontal&theme=tokyonight&quote=Your%20business%20is%20not%20to%20%27get%20somewhere%27%20-%20it%20is%20to%20be%20here.&author=Dan%20Millman" alt="thought of the day" />
+  <img src="https://readme-daily-quotes.vercel.app/api?type=horizontal&theme=tokyonight&quote=To%20perceive%20is%20to%20suffer.&author=Aristotle" alt="thought of the day" />
 </p>
 <!-- QUOTE:END -->
 
