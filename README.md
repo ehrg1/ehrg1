@@ -112,7 +112,7 @@ impaired users perceive their surroundings.
 
 <!-- QUOTE:START — updated daily by .github/workflows/quote.yml (do not edit between the markers) -->
 <p align="center">
-  <img src="https://readme-daily-quotes.vercel.app/api?type=horizontal&theme=tokyonight&quote=Being%20entirely%20honest%20with%20oneself%20is%20a%20good%20exercise.&author=Sigmund%20Freud" alt="thought of the day" />
+  <img src="https://readme-daily-quotes.vercel.app/api?type=horizontal&theme=tokyonight&quote=Success%20in%20any%20endeavor%20depends%20on%20the%20degree%20to%20which%20it%20is%20an%20expression%20of%20your%20true%20self.&author=Ralph%20Marston" alt="thought of the day" />
 </p>
 <!-- QUOTE:END -->
 
