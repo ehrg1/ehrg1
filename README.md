@@ -112,7 +112,7 @@ impaired users perceive their surroundings.
 
 <!-- QUOTE:START — updated daily by .github/workflows/quote.yml (do not edit between the markers) -->
 <p align="center">
-  <img src="https://readme-daily-quotes.vercel.app/api?type=horizontal&theme=tokyonight&quote=Follow%20your%20heart%2C%20listen%20to%20your%20inner%20voice%2C%20stop%20caring%20about%20what%20others%20think.&author=Roy%20T.%20Bennett" alt="thought of the day" />
+  <img src="https://readme-daily-quotes.vercel.app/api?type=horizontal&theme=tokyonight&quote=A%20good%20teacher%20opens%20the%20door%20for%20you%2C%20but%20you%20must%20enter%20the%20room%20by%20yourself.&author=Zen%20Proverb" alt="thought of the day" />
 </p>
 <!-- QUOTE:END -->
 
