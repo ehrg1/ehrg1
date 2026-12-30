@@ -112,7 +112,7 @@ impaired users perceive their surroundings.
 
 <!-- QUOTE:START — updated daily by .github/workflows/quote.yml (do not edit between the markers) -->
 <p align="center">
-  <img src="https://readme-daily-quotes.vercel.app/api?type=horizontal&theme=tokyonight&quote=The%20one%20who%20boasts%20does%20so%20only%20out%20of%20a%20feeling%20of%20inferiority.&author=Alfred%20Adler" alt="thought of the day" />
+  <img src="https://readme-daily-quotes.vercel.app/api?type=horizontal&theme=tokyonight&quote=By%20going%20within.%20Nowhere%20you%20can%20go%20is%20more%20peaceful%20-%20more%20free%20of%20interruptions%20-%20than%20your%20own%20soul.&author=Marcus%20Aurelius" alt="thought of the day" />
 </p>
 <!-- QUOTE:END -->
 
