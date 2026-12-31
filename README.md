@@ -112,7 +112,7 @@ impaired users perceive their surroundings.
 
 <!-- QUOTE:START — updated daily by .github/workflows/quote.yml (do not edit between the markers) -->
 <p align="center">
-  <img src="https://readme-daily-quotes.vercel.app/api?type=horizontal&theme=tokyonight&quote=By%20going%20within.%20Nowhere%20you%20can%20go%20is%20more%20peaceful%20-%20more%20free%20of%20interruptions%20-%20than%20your%20own%20soul.&author=Marcus%20Aurelius" alt="thought of the day" />
+  <img src="https://readme-daily-quotes.vercel.app/api?type=horizontal&theme=tokyonight&quote=Just%20because%20you%20are%20happy%20it%20does%20not%20mean%20that%20the%20day%20is%20perfect%20but%20that%20you%20have%20looked%20beyond%20its%20imperfections.&author=Bob%20Marley" alt="thought of the day" />
 </p>
 <!-- QUOTE:END -->
 
