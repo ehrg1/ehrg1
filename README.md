@@ -112,7 +112,7 @@ impaired users perceive their surroundings.
 
 <!-- QUOTE:START — updated daily by .github/workflows/quote.yml (do not edit between the markers) -->
 <p align="center">
-  <img src="https://readme-daily-quotes.vercel.app/api?type=horizontal&theme=tokyonight&quote=Mind%20is%20the%20creator%20of%20everything.%20You%20should%20therefore%20guide%20it%20to%20create%20only%20good.&author=Paramahansa%20Yogananda" alt="thought of the day" />
+  <img src="https://readme-daily-quotes.vercel.app/api?type=horizontal&theme=tokyonight&quote=Death%20walks%20faster%20than%20the%20wind%20and%20never%20returns%20what%20he%20has%20taken.&author=Hans%20Christian%20Andersen" alt="thought of the day" />
 </p>
 <!-- QUOTE:END -->
 
